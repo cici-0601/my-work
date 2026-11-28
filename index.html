@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 观察｜近期资讯</title>
+<style>
+:root{color-scheme:light;font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif;color:#161616;background:#f5f5f3}*{box-sizing:border-box}body{margin:0}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.hero{background:#141414;color:#fff}.mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #555;padding:20px 0;gap:16px}.mast a{color:inherit}.hero h1{font-size:clamp(4rem,11vw,8.8rem);letter-spacing:-.085em;line-height:1;margin:55px 0 14px}.hero p{margin:0;padding-bottom:48px;color:#ddd}.mono,time{font-family:Consolas,monospace}.edition{font-size:.9rem;letter-spacing:.08em}.bar{display:flex;flex-wrap:wrap;gap:8px;padding:25px 0;border-bottom:2px solid}.bar button{font:inherit;font-size:.875rem;background:transparent;border:1px solid #aaa;padding:5px 12px;cursor:pointer}.bar button[aria-pressed=true]{background:#151515;color:white;border-color:#151515}.row{display:grid;grid-template-columns:145px 1fr;gap:22px;border-bottom:1px solid #aaa;padding:32px 0}.row[hidden]{display:none}.meta{color:#505050;font-size:.9rem}.meta strong{display:block;color:#191919;margin-top:7px}.row h2{font-size:clamp(1.4rem,3vw,2.15rem);line-height:1.25;margin:0 0 14px;letter-spacing:-.035em}.row p{margin:7px 0}.label{font-size:.875rem;font-weight:700;margin-right:.65rem}.links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.9rem}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:2px dashed currentColor;outline-offset:4px}footer{padding:25px 0 45px;color:#444}footer h2{color:#161616;margin:0}footer p{margin:8px 0}@media(max-width:580px){.wrap{width:calc(100% - 32px)}.row{grid-template-columns:1fr;gap:9px;padding:23px 0}.meta{display:flex;gap:12px;align-items:center}.meta strong{margin:0}.hero h1{margin-top:36px}.hero p{padding-bottom:30px}.edition{letter-spacing:0}}
+</style>
+<header class="hero"><div class="wrap">
+<div class="mast"><span class="mono">AI BRIEF</span><a href="#sources">来源与核验</a></div>
+<h1>AI 观察</h1><p><span class="edition mono">2026.11.28</span>　｜　7 条近期 AI 动态</p>
+</div></header>
+<main class="wrap">
+<nav class="bar" aria-label="按公司筛选">
+<button type="button" aria-pressed="true" data-filter="all">全部</button>
+<button type="button" aria-pressed="false" data-filter="Anthropic">Anthropic</button>
+<button type="button" aria-pressed="false" data-filter="Google">Google</button>
+<button type="button" aria-pressed="false" data-filter="OpenAI">OpenAI</button>
+<button type="button" aria-pressed="false" data-filter="腾讯">腾讯</button>
+<button type="button" aria-pressed="false" data-filter="Microsoft">Microsoft</button>
+<button type="button" aria-pressed="false" data-filter="百度">百度</button>
+</nav>
+<article class="row" data-company="Anthropic"><div class="meta"><time datetime="2026-11-27">11.27</time><strong>Anthropic</strong></div><div>
+<h2>Claude Fable 5.2 服务短时降级，现已恢复</h2>
+<p><span class="label">背景</span>Claude 官方状态页记录了 claude.ai 上 Fable 5.2 请求错误率升高的事件。</p>
+<p><span class="label">内容</span>官方确认影响持续约 20 分钟，北京时间 18:20 至 18:40，18:49 将事件标记为已解决。状态页显示，官方在 18:34 公布已找到错误率升高的原因，18:40 部署修复并进入监控。11 月 25 日另有一次影响 Fable 5.2、Mythos 5.2、Opus 5.5、Sonnet 5.5 和 Haiku 5.5 的错误率升高事件。</p>
+<div class="links"><a href="https://status.claude.com/">Claude 官方状态页</a></div></div></article>
+<article class="row" data-company="腾讯"><div class="meta"><time datetime="2026-11-24">11.24</time><strong>腾讯</strong></div><div>
+<h2>混元发布 Hy-MT3，翻译覆盖 102 种语言</h2>
+<p><span class="label">背景</span>Hy-MT3 是混元翻译系列第三代，上一代支持 38 种语言。</p>
+<p><span class="label">内容</span>腾讯开放 1.8B、7B 和 30B-A3B 三档模型，并发布自动翻译评测工具 TransRubric。技术报告于 11 月 20 日公开，微博线索发表于 11 月 25 日。模型通过 Hugging Face 和 ModelScope 提供，其中 30B-A3B 采用混合专家架构。团队技术报告称，在其真实场景测试数据上，相较 Hy-MT2，出现误译、漏译或增译、指令遵循错误的样本比例分别下降 43%、74% 和 40%。这些数字采用团队报告的测试口径。</p>
+<div class="links"><a href="https://github.com/Tencent-Hunyuan/Hy-MT3">腾讯官方仓库</a><a href="https://arxiv.org/abs/2611.27673">团队技术报告</a><a href="https://weibo.com/2/detail/5369053736605775">微博线索</a></div></div></article>
+<article class="row" data-company="Google"><div class="meta"><time datetime="2026-11-24">11.24</time><strong>Google</strong></div><div>
+<h2>Google 计划扩建伦敦 AI 研发园区</h2>
+<p><span class="label">背景</span>Google 自 2016 年进驻伦敦国王十字区，并将伦敦园区定位为 AI 研发中心之一。</p>
+<p><span class="label">内容</span>Google 宣布计划购入 6 Pancras Square。相关办公空间将支持 Gemini、Search 和 YouTube 等产品团队，并与 Central Saint Giles、Platform 37 一同构成伦敦园区。Google 在同一公告中提到其 50 亿英镑英国投资，涉及 Waltham Cross 数据中心、AI Campus 和筹备中的 AI Exchange。50 亿英镑对应整体英国投资，公告未披露该楼宇的收购价格。</p>
+<div class="links"><a href="https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/expanding-london-home-kings-cross/">Google 官方博客</a></div></div></article>
+<article class="row" data-company="OpenAI"><div class="meta"><time datetime="2026-11-24">11.24</time><strong>OpenAI</strong></div><div>
+<h2>OpenAI API 新增医疗场景模型配置</h2>
+<p><span class="label">背景</span>OpenAI 为通过 API 构建医疗应用的组织提供专门配置。</p>
+<p><span class="label">内容</span>API 组织可通过 Responses API 使用相关配置。启用网页搜索后，模型可检索专门的医疗索引，帮助应用查找、比较和总结带引用的医学证据。发布说明以 Astra 和 Sol 为配置示例。API 组织无需开通 ChatGPT for Healthcare 工作区即可使用，适用能力和受保护健康信息的处理要求以官方文档为准。</p>
+<div class="links"><a href="https://help.openai.com/en/articles/9624314-model-release-notes">OpenAI 模型发布说明</a></div></div></article>
+<article class="row" data-company="OpenAI"><div class="meta"><time datetime="2026-11-23">11.23</time><strong>OpenAI</strong></div><div>
+<h2>GPT‑6.2 开始进入 ChatGPT 常规聊天</h2>
+<p><span class="label">背景</span>OpenAI 于 11 月 17 日先在 ChatGPT Work 和 Codex 中提供 GPT‑6.2 预览。</p>
+<p><span class="label">内容</span>面向 Plus、Pro、Business 和 Enterprise 逐步推出的常规聊天版本基于 GPT‑6.2 Sol，针对日常对话调优。官方更新说明列出复杂指令、联网查找和图片理解等改进，也将追问时机列为调整方向。例如，它可以结合价格、位置和入住优先事项比较酒店，也可以在用户表达降价提醒需求时提出设置提醒。OpenAI 在常规聊天环境的自测中报告，图片理解得分为 71.7%，GPT‑6 在同项测试中为 47.4%。</p>
+<div class="links"><a href="https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT 发布说明</a><a href="https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-major-gpt-6-2-upgrade-5-things-to-try-right-now">Tom’s Guide 报道</a></div></div></article>
+<article class="row" data-company="Microsoft"><div class="meta"><time datetime="2026-11-17">11.17</time><strong>Microsoft</strong></div><div>
+<h2>微软在 Ignite 介绍 Microsoft IQ 平台</h2>
+<p><span class="label">背景</span>Ignite 2026 于 11 月 17 日开幕，会上集中发布面向企业的 Copilot 与智能体更新。</p>
+<p><span class="label">内容</span>微软介绍 Microsoft IQ 平台，目标是让智能体利用企业内部信息与业务上下文，并同时宣布 Microsoft-Decision-1.1 正式可用。官方将后者定位为面向快速、低成本决策的模型。大会新闻中心还列出了面向工作场景的 Copilot 更新和 Azure Cobalt 200 虚拟机的可用公告，分别对应应用和云基础设施层面的更新。</p>
+<div class="links"><a href="https://news.microsoft.com/events/ignite/2026/">微软 Ignite 官方新闻中心</a><a href="https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf">大会主题演讲实录</a></div></div></article>
+<article class="row" data-company="百度"><div class="meta"><time datetime="2026-11-16">11.16</time><strong>百度</strong></div><div>
+<h2>百度披露第三季度 AI 云基础设施收入同比增 94%</h2>
+<p><span class="label">背景</span>百度公布截至 9 月 30 日的第三季度未经审计业绩，单列 AI 云基础设施业务。</p>
+<p><span class="label">内容</span>该业务当季收入为人民币 82 亿元。其中 GPU 云收入同比增长 191%、环比增长 43%。同一份公告披露，AI 应用收入为人民币 26 亿元，同比大致持平。公司还在当月推出支持编程与智能体工作流的文心 5.5 Flash Preview，以及连接模型服务商与客户的词元交易平台。</p>
+<div class="links"><a href="https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results">百度投资者关系公告</a><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600627_c.pdf">港交所中文披露</a></div></div></article>
+</main>
+<footer class="wrap" id="sources"><h2>来源与核验</h2><p>截至 2026 年 11 月 28 日。日期采用厂商公告、发布记录或事件发生日；如有多个节点，正文注明差异。财报数字采用公司披露口径。微博用作发现线索，相关事实回查官方仓库和技术报告。</p><p>本期检索覆盖厂商官网、公开模型仓库、知乎、微博和微信公众号。知乎及微信公众号未找到可纳入本期并回溯原始证据的文章。本页为一期静态快照。</p></footer>
+<script>
+const buttons = document.querySelectorAll('[data-filter]');
+const stories = document.querySelectorAll('[data-company]');
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    const company = button.dataset.filter;
+    for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+    for (const story of stories) story.hidden = company !== 'all' && story.dataset.company !== company;
+  });
+}
+</script>
+</html>
